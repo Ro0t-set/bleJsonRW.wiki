@@ -24,7 +24,7 @@ while True:
 
 ```
 
-In this example, when arrive a notification from device "30:ae:a4:97:9f:32", the notification will be printed 
+In this example, when arrive a notification from device "f0:08:d1:cc:dd:9e", the notification will be printed 
 
 BleConnection run a thread to maintain connection with the device
 
