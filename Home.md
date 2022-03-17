@@ -10,11 +10,18 @@ BleConnection object take as the first argument the mac address of the device wi
 
 ```python
 from  ble.bleConnection import BleConnection
+import time
 
 def printData(mes):
     print(mes)
 
-esp32Connection = BleConnection("30:ae:a4:97:9f:32", printData)
+esp32 = BleConnection("f0:08:d1:cc:dd:9e", printData)
+
+while True:
+    print(esp32.write("Hello Word!!"))
+    time.sleep(2)
+
+
 ```
 
 In this example, when arrive a notification from device "30:ae:a4:97:9f:32", the notification will be printed 
